@@ -14,10 +14,21 @@ h3{
     color: black;
     font-weight: bold;
 }
+input::placeholder{
+    color: black;
+    font-size: 20px;
+    font-family:monospace;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 5px;
+}
 body{
     gap: 200px;
     background-color:sienna;
-    user-select: none;
 }
 input{
     color: black;
